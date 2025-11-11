@@ -1,0 +1,43 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/arm-none-eabi-gcc",
+      "-Os",
+      "-std=c99",
+      "-ggdb3",
+      "-mcpu=cortex-m3",
+      "-mthumb",
+      "-msoft-float",
+      "-fno-common",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-Wextra",
+      "-Wshadow",
+      "-Wno-unused-variable",
+      "-Wimplicit-function-declaration",
+      "-Wredundant-decls",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-Wall",
+      "-Wundef",
+      "-Iinc",
+      "-I.",
+      "-I.",
+      "-I../libopencm3/include",
+      "-Iinc",
+      "-I.",
+      "-I.",
+      "-I../libopencm3/include",
+      "-DSTM32F1",
+      "-DSTM32F103C6",
+      "-I../libopencm3/include",
+      "-c",
+      "-o",
+      "bin/my-project.o",
+      "my-project.c"
+    ],
+    "directory": "/home/oliver/Documents/code/STM32/Snake/my-project",
+    "file": "/home/oliver/Documents/code/STM32/Snake/my-project/my-project.c",
+    "output": "/home/oliver/Documents/code/STM32/Snake/my-project/bin/my-project.o"
+  }
+]

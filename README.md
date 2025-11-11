@@ -1,18 +1,12 @@
-Easy "clone and go" repository for a libopencm3 based project.
+Simple snake message for the stm32f103c6t6a
 
-# Instructions
- 1. git clone --recurse-submodules https://github.com/libopencm3/libopencm3-template.git your-project
- 2. cd your-project
- 3. make -C libopencm3 # (Only needed once)
- 4. make -C my-project
+This uses a d pad of 4 conventional breadboard buttons connected to B12 - B15. The buttons are connected to 3.3v
 
-If you have an older git, or got ahead of yourself and skipped the ```--recurse-submodules```
-you can fix things by running ```git submodule update --init``` (This is only needed once)
+It also uses 1.44 spi 128x128 v1.1 the red one. Connected to SPI1.
 
-# Directories
-* my-project contains your application
-* my-common-code contains something shared.
+There are probably other things I forgot but no one is likley to read this.
 
-# As a template
-You should replace this with your _own_ README if you are using this
-as a template.
+If you did thanks and goodby.
+
+
+this project uses libopencm3

@@ -1,0 +1,8 @@
+#!/bin/bash
+make
+if [ $? != 0 ]; then
+    echo "build failed write aborted"
+    exit
+else
+    st-flash --reset write snake.bin 0x8000000
+fi

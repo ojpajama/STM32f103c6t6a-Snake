@@ -1,13 +1,12 @@
-PROJECT = awesomesauce
+PROJECT = snake
 BUILD_DIR = bin
 
-SHARED_DIR = ../my-common-code
 CFILES = my-project.c
-CFILES += api.c
-AFILES += api-asm.S
+CFILES += $(wildcard src/*.c)
+INCLUDES += -Iinc
 
 # TODO - you will need to edit these two lines!
-DEVICE=stm32f407vgt6
+DEVICE=stm32f103c6
 OOCD_FILE = board/stm32f4discovery.cfg
 
 # You shouldn't have to edit anything below here.
